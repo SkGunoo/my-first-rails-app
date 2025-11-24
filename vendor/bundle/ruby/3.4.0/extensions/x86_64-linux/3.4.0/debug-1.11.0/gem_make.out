@@ -1,0 +1,19 @@
+current directory: /home/superuser/Documents/odin_project/my_first_rails_app/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+/home/superuser/.local/share/mise/installs/ruby/3.4.7/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/superuser/Documents/odin_project/my_first_rails_app/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251123-156424-cnxwgg sitelibdir\=./.gem.20251123-156424-cnxwgg clean
+
+current directory: /home/superuser/Documents/odin_project/my_first_rails_app/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251123-156424-cnxwgg sitelibdir\=./.gem.20251123-156424-cnxwgg
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/superuser/Documents/odin_project/my_first_rails_app/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251123-156424-cnxwgg sitelibdir\=./.gem.20251123-156424-cnxwgg install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20251123-156424-cnxwgg/debug
+
+current directory: /home/superuser/Documents/odin_project/my_first_rails_app/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251123-156424-cnxwgg sitelibdir\=./.gem.20251123-156424-cnxwgg clean
